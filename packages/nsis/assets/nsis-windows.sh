@@ -374,7 +374,7 @@ PLUGIN_URLS=(
     # renovate: datasource=github-releases depName=DigitalMediaServer/NSIS-INetC-plugin
     "https://github.com/DigitalMediaServer/NSIS-INetC-plugin/releases/download/v1.0.5.7/INetC.zip"
     # renovate: datasource=github-releases depName=lordmulder/stdutils
-    "https://github.com/lordmulder/stdutils/releases/download/1.14/StdUtils.2018-10-27.zip"
+    "https://github.com/lordmulder/stdutils/releases/download/1.16/StdUtils.2026-12-14.zip"
     "https://nsis.sourceforge.io/mediawiki/images/4/4c/SpiderBanner_plugin.zip"
     "https://nsis.sourceforge.io/mediawiki/images/1/18/NsProcess.zip"
     "https://nsis.sourceforge.io/mediawiki/images/8/8f/UAC.zip"
@@ -386,7 +386,7 @@ PLUGIN_URLS=(
 
 PLUGIN_SHA256=(
     "b01077e56ebb19c005b45d40f837958ca6a92f51a5a937dc1bb497c7c7f2aa93"  # INetC
-    "3ffe893dc7477fdb1cac551a86ae017509e1f2d0ebdc7185fd0fbaf20870688c"  # StdUtils
+    "a04fe70cacab5b96b3d15a30b0c885565d961a04aae488fcbc8230b9ae553b64"  # StdUtils
     "45c79a024e5122834a3473a87649757bc11958a11602a3ce2d9f7ce006f0e2b7"  # SpiderBanner
     "fc19fc66a5219a233570fafd5daeb0c9b85387b379f6df5ac8898159a57c5944"  # NsProcess
     "20e3192af5598568887c16d88de59a52c2ce4a26e42c5fb8bee8105dcbbd1760"  # UAC
@@ -407,13 +407,13 @@ PLUGIN_LICENSE_FILES=(
     # renovate: datasource=github-releases depName=DigitalMediaServer/NSIS-INetC-plugin
     "INetC|https://raw.githubusercontent.com/DigitalMediaServer/NSIS-INetC-plugin/v1.0.5.7/LICENSE.md|c5ee66863fcea719d3b4badeb81fcf0021796b693b4b8b3821d9ce53e447cdf3|LICENSE.md"
     # renovate: datasource=github-releases depName=lordmulder/stdutils
-    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.14/LGPL.txt|dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551|LGPL.txt"
+    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.16/LGPL.txt|dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551|LGPL.txt"
     # renovate: datasource=github-releases depName=lordmulder/stdutils
-    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.14/LGPL_CLARIFICATION.txt|49287ffa37d51910a8cb595d7ab64ebd2d42525384b16d4322783a0e57a77194|LGPL_CLARIFICATION.txt"
+    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.16/LGPL_CLARIFICATION.txt|49287ffa37d51910a8cb595d7ab64ebd2d42525384b16d4322783a0e57a77194|LGPL_CLARIFICATION.txt"
     # renovate: datasource=github-releases depName=lordmulder/stdutils
-    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.14/Contrib/StdUtils/src/rhash/COPYING.txt|8cf876d3406a2eed6c17ae804c8958bd78d3a0f63c30d6e2e789ab575e9fde40|src/rhash/COPYING.txt"
+    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.16/Contrib/StdUtils/src/rhash/COPYING.txt|8cf876d3406a2eed6c17ae804c8958bd78d3a0f63c30d6e2e789ab575e9fde40|src/rhash/COPYING.txt"
     # renovate: datasource=github-releases depName=lordmulder/stdutils
-    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.14/Contrib/StdUtils/src/blake2/COPYING.txt|a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499|src/blake2/COPYING.txt"
+    "StdUtils|https://raw.githubusercontent.com/lordmulder/stdutils/1.16/Contrib/StdUtils/src/blake2/COPYING.txt|a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499|src/blake2/COPYING.txt"
 )
 
 # "<plugin><TAB><url><TAB><sha256>" for every plugin downloaded, for LICENSES/README.md
