@@ -56,9 +56,12 @@ jobs:
         with:
           persist-credentials: false
 
+      # Not `brew install scons`: Homebrew has no Intel bottles anymore, so on macos-15-intel it builds Python from source
+      # and then fails to link it over the image's python.org Python. pipx is preinstalled on both macOS runners.
       - name: Install dependencies
         run: |
-          brew install scons
+          pipx install scons==4.11.0
+          pipx environment --value PIPX_BIN_DIR >> "$GITHUB_PATH"
         shell: bash
 
       - name: Build macOS binary
